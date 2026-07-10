@@ -1,15 +1,14 @@
 # Nyeras-Innovation-Power-BI
-# 📊 Nyeras Innovation Pvt. Ltd. – Power BI Dashboard
+#  Nyeras Innovation Pvt. Ltd. – Power BI Dashboard
 
-## 📌 Project Overview
+##  Project Overview
 
 This project presents an interactive Power BI dashboard developed for **Nyeras Innovation Pvt. Ltd.** to analyze operational data, track key performance indicators, monitor pending activities, and support data-driven decision-making.
 
 The dashboard transforms raw business data into meaningful visual insights using interactive charts, KPI cards, filters, and slicers.
 
----
 
-## 🎯 Project Objective
+##  Project Objective
 
 The main objectives of this project are to:
 
@@ -21,9 +20,9 @@ The main objectives of this project are to:
 - Reduce manual analysis using dynamic Power BI visuals
 - Support faster and better decision-making
 
----
 
-## 🧩 Problem Statement
+
+##  Problem Statement
 
 Managing large volumes of operational data manually can make it difficult to:
 
@@ -35,9 +34,8 @@ Managing large volumes of operational data manually can make it difficult to:
 
 This Power BI dashboard was developed to solve these challenges by providing a centralized and interactive reporting solution.
 
----
 
-## 🛠️ Tools & Technologies Used
+##  Tools & Technologies Used
 
 - **Power BI Desktop** – Dashboard development and visualization
 - **Power Query** – Data cleaning and transformation
@@ -46,9 +44,9 @@ This Power BI dashboard was developed to solve these challenges by providing a c
 - **Data Modeling** – Building relationships between tables
 - **GitHub** – Project documentation and version control
 
----
 
-## 📊 Dashboard Features
+
+##  Dashboard Features
 
 - Interactive KPI Cards
 - Dynamic Charts and Graphs
@@ -61,28 +59,26 @@ This Power BI dashboard was developed to solve these challenges by providing a c
 - Trend Analysis
 - Management-Friendly Dashboard Layout
 
----
 
-## 📈 Key Analysis Areas
+##  Key Analysis Areas
 
-### 👤 Team Member-wise Analysis
+###  Team Member-wise Analysis
 Analyze records based on individual team members and compare their performance.
 
-### 📌 Status-wise Analysis
+###  Status-wise Analysis
 Track records across different status categories to understand overall progress.
 
-### ⏳ Pending Analysis
+###  Pending Analysis
 Identify pending activities and areas requiring immediate attention.
 
-### ✅ Completion Analysis
+###  Completion Analysis
 Monitor completed records and evaluate operational progress.
 
-### 📉 Trend Analysis
+###  Trend Analysis
 Understand changes in performance and activity over time using visual charts.
 
----
 
-## 🔄 Project Workflow
+##  Project Workflow
 
 1. Collected raw business data
 2. Imported data into Power BI
@@ -96,9 +92,8 @@ Understand changes in performance and activity over time using visual charts.
 10. Tested dashboard interactions
 11. Generated actionable business insights
 
----
 
-## 🧹 Data Cleaning Process
+##  Data Cleaning Process
 
 The following data preparation activities were performed:
 
@@ -110,9 +105,8 @@ The following data preparation activities were performed:
 - Renamed columns for better understanding
 - Prepared data for analysis and visualization
 
----
 
-## 📐 DAX & KPI Development
+##  DAX & KPI Development
 
 DAX measures were used to calculate important business metrics such as:
 
@@ -126,9 +120,8 @@ DAX measures were used to calculate important business metrics such as:
 
 > Note: Exact measures depend on the final dataset structure used in the Power BI report.
 
----
 
-## 🎛️ Interactive Dashboard Functionality
+##  Interactive Dashboard Functionality
 
 The dashboard includes interactive slicers that allow users to filter and analyze data dynamically.
 
@@ -142,9 +135,8 @@ Users can select specific:
 
 When a slicer selection changes, the connected charts, cards, and tables automatically update.
 
----
 
-## 💡 Business Value
+##  Business Value
 
 This dashboard helps the organization to:
 
